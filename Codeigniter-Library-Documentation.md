@@ -2,10 +2,33 @@
 
 ## Exports Library ##
 ### Using Excel ### 
-`` Function``
+
+**Description**
+
+Exporting dynamic datas into excel spreadsheet with customize options you will see below. This method uses the [PHPExcel](https://github.com/PHPOffice/PHPExcel) library.
+
+**Method**
+
 >excel( $data, $attributes )
 
-`` Full usage ``
+**Parameters**
+* $data
+
+    (array/object) (required) The data to be exported.
+
+    Default: _None_ 
+
+* $attributes
+
+    (array) (optional) The options for customizing the file to be exported. The list of arguments is listed below after this line.
+
+    **Arguments**
+
+    * 'sheetIndex' - The index position of the active sheet.
+    
+        Default: _0_
+
+_**F_ull code usage**
 
     $attributes = array(
 		'sheetIndex' 			=> 0,
