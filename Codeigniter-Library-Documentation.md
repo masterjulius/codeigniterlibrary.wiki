@@ -7,13 +7,13 @@
 
 `` Full usage ``
 
-		$attributes = array(
+    $attributes = array(
 			'sheetIndex' 			=> 0,
-			'sheetTitle'			=> 'Sheet1',
-			'headerColumns'			=> array(),
+			'sheetTitle'			=> 'My First Sheet',
+			'headerColumns'			=> array('Product ID', 'Product Name', 'Product Description', 'Product Price'),
 			'headerColumnStart'		=> 'A',
 			'headerRowStart'		=> 1,
-			'cellValueKeys'			=> array('id', 'code'),
+			'cellValueKeys'			=> array('id', 'name', 'description', 'price'),
 			'dataColumnStart'		=> 'A',
 			'dataRowStart'			=> 2,
 			'fileNamePrefix'		=> 'Export_',
@@ -21,6 +21,6 @@
 			'passwordProtected'		=> true,
 			'workbookPassword'		=> '1234567890',
 			'sheetPassword'			=> '1234567890'
-		);
+    );
 
-		$this->exports->excel( $data, $attributes );
+    $this->exports->excel( $data, $attributes );
