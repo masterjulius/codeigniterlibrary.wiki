@@ -33,15 +33,15 @@ _**F_ull code usage**
     $attributes = array(
 		'sheetIndex' 			=> 0,
 		'sheetTitle'			=> 'My First Sheet',
-		'headerColumns'			=> array('Product ID', 'Product Name', 'Product Description', 'Product Price'),
+		'headerColumns'			=> array(),
 		'headerColumnStart'		=> 'A',
 		'headerRowStart'		=> 1,
-		'cellValueKeys'			=> array('id', 'name', 'description', 'price'),
+		'cellValueKeys'			=> array(),
 		'dataColumnStart'		=> 'A',
 		'dataRowStart'			=> 2,
 		'fileNamePrefix'		=> 'Export_',
 		'dateFormat'			=> 'Y-m-d_H-i-s', 
-		'passwordProtected'		=> true,
+		'passwordProtected'		=> false,
 		'workbookPassword'		=> '1234567890',
 		'sheetPassword'			=> '1234567890'
     );
