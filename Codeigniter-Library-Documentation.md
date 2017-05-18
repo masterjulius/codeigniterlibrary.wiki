@@ -28,7 +28,7 @@ Exporting dynamic datas into excel spreadsheet with customize options you will s
     
         Default: _0_
 
-_**F_ull code usage**
+**Full code usage**
 
     $attributes = array(
 		'sheetIndex' 			=> 0,
