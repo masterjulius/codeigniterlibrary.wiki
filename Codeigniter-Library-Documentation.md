@@ -1,6 +1,6 @@
 # This is my codeignitelibrary documentation #
 
-## Exports Library ##
+## Exports Class ##
 ### Using Excel ### 
 
 **Description**
