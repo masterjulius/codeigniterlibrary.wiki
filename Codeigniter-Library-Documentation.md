@@ -28,6 +28,22 @@ Exporting dynamic datas into excel spreadsheet with customize options you will s
     
         Default: _0_
 
+    * 'sheetTitle' - The sheet title/name of the current active sheet.
+    
+        Default: _'My First Sheet'_
+
+    * 'headerColumns' - (array) (required) The names to be assigned in the header columns.
+    
+        Default: _none_
+
+    * 'headerColumnStart' - (string) The column name to start with.
+    
+        Default: _'A'_
+
+    * 'headerRowStart' - The row number (starting from number 1 and not number 0) to start with.
+    
+        Default: _2_
+
 **Full code usage**
 
     $attributes = array(
